@@ -1,0 +1,102 @@
+/* Basic styling for the quiz */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, rgb(7, 7, 7), rgb(193, 192, 192));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0; /* Remove default margin */
+    color: #333; /* Dark text for better contrast */
+  }
+  
+  /* Correct and Incorrect answer styles */
+  .correct {
+    background-color: rgb(94, 233, 94) !important; /* Bright green */
+  }
+  
+  .incorrect {
+    background-color: rgb(214, 79, 79) !important; /* Red for incorrect */
+  }
+  
+  /* Container styling */
+  #quiz-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+  }
+  
+  #quiz-container:hover {
+    transform: scale(1.02);
+  }
+  
+  /* Header */
+  h2 {
+    text-align: center;
+    color: #007BFF;
+  }
+  
+  /* Choices styling */
+  #choices {
+    padding: 0;
+  }
+  
+  #choices li {
+    list-style: none;
+    padding: 15px;
+    margin: 10px 0;
+    background: #e9ecef;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s, transform 0.2s;
+  }
+  
+  #choices li:hover {
+    background: #ced4da;
+    transform: scale(1.02);
+  } 
+  
+  /* Timer, Progress, and Score */
+  #timer, #progress, #score {
+    margin-top: 15px;
+    font-size: 18px;
+    text-align: center;
+    color: #6c757d;
+  }
+  
+  /* Start and Next buttons */
+  #start-btn, #next-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    transition: background 0.3s;
+    width: 100%;
+  }
+  
+  #start-btn:hover, #next-btn:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Next button shown only when question is answered */
+  .show-next #next-btn {
+    display: block;
+  }
+  
+  /* Final score display */
+  #quiz-container .final-score {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    margin-top: 20px;
+  }
+  

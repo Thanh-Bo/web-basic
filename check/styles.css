@@ -1,0 +1,107 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+  }
+  
+  .main-content {
+    display: flex; /* Enables Flexbox for side-by-side layout */
+    align-items: center; /* Centers items vertically */
+    justify-content: space-between; /* Separates text and image */
+    padding: 50px; /* Adds padding around the content */
+    max-width: 1200px; /* Limits the width */
+    margin: 0 auto; /* Centers the main-content on the page */
+  }
+  
+  .text-section {
+    flex: 1; /* Allows text-section to grow and take available space */
+    margin-right: 20px; /* Adds space between text and image */
+  }
+  
+  .text-section h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .text-section p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  .button-group {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .shop-now, .category {
+    padding: 10px 20px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .shop-now {
+    background-color: #d40000;
+    color: #fff;
+  }
+  
+  .category {
+    background-color: transparent;
+    border: 2px solid #000;
+    color: #000;
+  }
+  
+  .available-on {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .available-on span {
+    margin-right: 10px;
+    font-size: 0.9rem;
+  }
+  
+  .available-on img {
+    height: 30px;
+    margin-right: 10px;
+  }
+  
+  .image-section {
+    flex: 1; /* Allows image-section to take available space */
+    display: flex;
+    justify-content: center; /* Centers the image horizontally */
+  }
+  
+  .shoe-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    transform: rotate(-20deg); /* Adds a slight rotation for effect */
+  }
+  
+  /* Responsive adjustments for smaller screens */
+  @media (max-width: 768px) {
+    .main-content {
+      flex-direction: column; /* Stacks text and image vertically */
+      text-align: center;
+    }
+  
+    .text-section {
+      margin-right: 0;
+      margin-bottom: 20px;
+    }
+  
+    .shoe-image {
+      max-width: 100%;
+    }
+  }
+  

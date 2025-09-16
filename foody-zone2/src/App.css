@@ -1,0 +1,17 @@
+*{
+    margin : 0 ;
+    padding : 0;
+    box-sizing: border-box;
+}
+html{
+    overflow-x: hidden;
+    width : 100%;
+}
+.App {
+    background-image: url('bg.png'); /* Background image for the entire app */
+    background-size: cover; /* Ensure image covers the entire background */
+    background-position: center; /* Center the background image */
+    background-repeat: no-repeat; /* Prevent image from repeating */
+    height : 100vh;
+    
+}

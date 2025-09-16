@@ -1,0 +1,30 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding : 20px;
+}
+.logo{
+    width : 40px;
+
+}
+.navlink{
+    list-style-type: none;
+    display: flex;
+    gap : 20px;
+}
+.navlink li{
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+}
+.login {
+    border : none;
+    background-color: rgb(243, 65, 65);
+    color : white;
+    padding : 10px 20px;
+    border-radius: 5px;
+}
+.login:hover{
+    background-color: red;
+}

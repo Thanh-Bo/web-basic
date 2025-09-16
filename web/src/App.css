@@ -1,0 +1,137 @@
+/* Reset all margins, padding, and box-sizing for all elements */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Prevent horizontal scrolling only and set full width and height for viewport */
+html, body {
+  overflow-x: hidden; /* This disables only horizontal scrolling */
+  width: 100%;
+  height: 100%;
+}
+
+/* Container for the overall layout */
+.container {
+  width: 100vw; /* Full viewport width */
+  max-width: 100%; /* Prevents overflow beyond viewport width */
+  margin: 0 auto; /* Centers the container horizontally */
+  padding: 20px; /* Adds padding around the content */
+}
+  
+/* Navbar setup for horizontal layout and centered items */
+.navbar {
+  display: flex; /* Uses flexbox for alignment */
+  justify-content: space-between; /* Spaces out items within the navbar */
+  align-items: center; /* Vertically centers items within the navbar */
+}
+
+/* Logo style */
+.logo {
+  height: 40px; /* Sets a specific height for the logo */
+}
+
+/* Styling for navbar links */
+.navbar nav a {
+  margin: 0 15px; /* Adds space between navigation links */
+  text-decoration: none; /* Removes underline from links */
+  color: #000; /* Sets link color to black */
+  font-weight: bold; /* Makes link text bold */
+}
+
+/* Login button styling */
+.login-button {
+  background-color: #d40000; /* Sets background color to red */
+  color: #fff; /* Sets text color to white */
+  padding: 8px 16px; /* Adds padding around the button */
+  border: none; /* Removes default border */
+  cursor: pointer; /* Changes cursor to pointer on hover */
+  border-radius: 5px; /* Rounds the corners */
+}
+
+/* Main content layout */
+.main-content {
+  display: flex; /* Uses flexbox to position content */
+  align-items: center; /* Centers content vertically */
+  justify-content: space-between; /* Spaces out items horizontally */
+  max-width: 1100px; /* Controls the maximum width of the content */
+  margin: 20px auto; /* Centers content and adds space above with margin */
+}
+
+/* Text section within main content */
+.text-section {
+  max-width: 50%; /* Limits text section to 50% of main content width */
+}
+
+/* Styling for main heading */
+.text-section h1 {
+  font-size: 5em; /* Large font size for the main heading */
+  font-weight: 900; /* Makes text very bold */
+  text-transform: uppercase; /* Converts text to uppercase */
+}
+
+/* Styling for paragraph text */
+.text-section p {
+  margin-top: 20px; /* Adds space above paragraph */
+  color: #555; /* Sets text color to a light gray */
+  font-size: 1rem; /* Sets font size for readability */
+  line-height: 1.5; /* Improves readability with line spacing */
+}
+
+/* Button group styling for spacing */
+.button-group {
+  margin-top: 20px; /* Adds space above the buttons */
+}
+
+/* General styling for buttons */
+.shop-now, .category {
+  padding: 10px 20px; /* Adds padding around the button text */
+  border: none; /* Removes default border */
+  cursor: pointer; /* Changes cursor to pointer on hover */
+  font-size: 1rem; /* Sets font size */
+  border-radius: 5px; /* Rounds the corners */
+  margin-right: 50px; /* Adds space between buttons */
+}
+
+/* Styling for "Shop Now" button */
+.shop-now {
+  background-color: #d40000; /* Sets background color to red */
+  color: #fff; /* Sets text color to white */
+}
+
+/* Styling for "Category" button */
+.category {
+  background-color: transparent; /* Transparent background */
+  border: 2px solid #000; /* Black border */
+  color: #000; /* Black text color */
+}
+
+/* Section for "Available On" logos */
+.available-on {
+  
+  margin-top: 20px; /* Adds space above the section */
+  display: flex; /* Uses flexbox for horizontal alignment */
+
+  align-items: center; /* Centers items vertically */
+}
+
+/* Styling for text in "Available On" section */
+.available-on span {
+  margin-right: 10px; /* Adds space to the right of the text */
+  font-size: 0.9rem; /* Sets font size */
+}
+
+/* Styling for logos in "Available On" section */
+.available-on img {
+  height: 30px; /* Sets height of logos */
+  margin-right: 30px; /* Adds space between logos */
+}
+
+/* Shoe image styling in image section */
+.image-section .shoe-image {
+  max-width: 500px; /* Limits image width */
+  width: 100%; /* Sets image width to 100% of container */
+  height: auto; /* Maintains aspect ratio */
+  transform: rotate(10deg); /* Rotates image for a tilted effect */
+}

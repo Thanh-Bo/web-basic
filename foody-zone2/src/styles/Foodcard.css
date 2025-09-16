@@ -1,0 +1,36 @@
+.food-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Three cards per row */
+    gap: 20px; /* Space between cards */
+    max-width: 1200px; /* Adjust this as needed */
+    margin: 0 auto; /* Center the grid */
+    padding: 20px;
+}
+.food-card{
+    display: flex;
+    background-color: #545454;
+    gap : 10px;
+    width : 350px;
+    margin-right : 20px;
+    margin-bottom : 10px;   
+    border-radius : 10px;
+}
+.food-image{
+    max-width: 30%;
+}
+.food-text{
+    color : white;
+}
+.food-description{
+    opacity: 0.7;
+}
+.food-price{
+    text-align: center;
+    background-color: red;
+    padding : 5px 10px;
+    width : 80px;
+    border-radius: 5px;
+    margin-top : 10px;
+    position: relative;
+    right : -150px;
+}
